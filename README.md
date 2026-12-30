@@ -1,5 +1,9 @@
 # Linear Programming Bounds for General $(r,\delta)$-Quantum Locally Recoverable Codes
 
+Source code and data for:
+
+Yang Li, San Ling, and Maosheng Xiong, *Linear Programming Bounds for General $(r,\delta)$-Quantum Locally Recoverable Codes*.
+
 ## Files
 
 - `qlrc_lp_bounds.py`
